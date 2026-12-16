@@ -1,0 +1,22 @@
+{
+  "service": "AiMetaverse",
+  "repo": "Constellation25/AiMetaverse",
+  "license": "Apache-2.0",
+  "visibility": "public",
+  "fork_dependent": false,
+  "upstream_repo": null,
+  "original_developer": "Kre8tive Holdings",
+  "vertical_layer": "LAYER_2_DOMAIN_ENGINES",
+  "schema_role": "Backend compute, FastAPI microservice & sovereign engine.",
+  "chained_entrypoint": "entrypoint_chain.sh",
+  "obsidian_webview": "https://github.io?node=AiMetaverse&repo=Constellation25/AiMetaverse",
+  "system_graph_webview": "https://github.io?node=AiMetaverse&repo=Constellation25/AiMetaverse",
+  "stack": {
+    "Python": 11,
+    "HTML": 146,
+    "CSS": 3,
+    "JS": 14,
+    "Shell": 5
+  },
+  "updated_at": "2026-12-16T12:58:17Z"
+}
