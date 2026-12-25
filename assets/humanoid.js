@@ -255,10 +255,11 @@
   }
 
   function assetBase() {
-    var sc = document.querySelector('script[src$="humanoid.js"]');
-    if (sc && sc.src) return sc.src.replace(/[^/]*$/, '');
-    return 'assets/';
-  }
+  var sc = document.querySelector('script[src*="humanoid"]');
+  if (sc && sc.src) return sc.src.replace(/[^/]*$/, '');
+  if (window.AIMV_ASSET_BASE) return String(window.AIMV_ASSET_BASE).replace(/\/*$/, '/');
+  return 'assets/';
+}
   function realFaceSrc() {
     return (window.AIMV_FACES && window.AIMV_FACES.real) || (assetBase() + 'face-real.jpg');
   }
@@ -361,7 +362,7 @@
     checkReminders();
 
     launch.addEventListener('click', function () { state.open ? close() : open(); });
-    $('#hm-close').addEventListener('click', close);
+    var closeBtn = $('#hm-close'); if (closeBtn) closeBtn.addEventListener('click', close);
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && state.open) close(); });
 
     el.talk.addEventListener('click', function () {
